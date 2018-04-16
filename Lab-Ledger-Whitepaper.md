@@ -1,1 +1,1 @@
-Welcome to the LabLedger wiki!
+# **Lab Ledger - A Blockchain Ecosystem For Scientists**
